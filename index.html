@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10251f">
+  <meta name="description" content="Ciclo de estudos para Auditor Fiscal Estadual">
+  <title>Ciclo SEFAZ</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div>
+        <p class="eyebrow">PROJETO AUDITOR FISCAL ESTADUAL</p>
+        <h1>Ciclo de estudos</h1>
+        <p class="sub">36 blocos · 1 hora por bloco · 85% de meta</p>
+      </div>
+      <button class="icon-btn" id="resetBtn" aria-label="Reiniciar ciclo" title="Reiniciar ciclo">↻</button>
+    </header>
+
+    <section class="summary card">
+      <div class="summary-line">
+        <div><span class="muted">Progresso do ciclo</span><strong id="progressText">0/36</strong></div>
+        <div class="percent" id="percentText">0%</div>
+      </div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <div class="summary-foot">
+        <span id="remainingText">36 blocos restantes</span>
+        <span>Meta: <b>85% de acertos</b></span>
+      </div>
+    </section>
+
+    <section class="toolbar">
+      <div>
+        <h2>Disciplinas do ciclo</h2>
+        <p class="muted small">Toque nos blocos para marcar como concluídos.</p>
+      </div>
+      <button id="clearBtn" class="text-btn">Desmarcar tudo</button>
+    </section>
+
+    <section id="subjects" class="subjects"></section>
+
+    <section class="method card">
+      <h2>Como executar cada bloco</h2>
+      <div class="method-grid">
+        <div><b>15 min</b><span>Questões sem consulta</span></div>
+        <div><b>20 min</b><span>Corrigir e estudar lacunas</span></div>
+        <div><b>20 min</b><span>Novas questões</span></div>
+        <div><b>5 min</b><span>Registrar erros</span></div>
+      </div>
+      <p class="note">Em assunto totalmente novo, aumente temporariamente a teoria, mas volte às questões no mesmo bloco.</p>
+    </section>
+
+    <footer>Os dados ficam salvos neste aparelho. O ciclo funciona offline após a primeira abertura pelo navegador.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
